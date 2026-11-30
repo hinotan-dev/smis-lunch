@@ -1,0 +1,704 @@
+{
+  "month": "2026-12",
+  "school": "St. Mary's International School",
+  "supplier": "Cezars Kitchen",
+  "source": "cezars.pdf (Dec 2026)",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "type": "menu",
+      "kcal": 896,
+      "protein": 24.2,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SESAME",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Stir Fried Pork",
+          "zh": "炒猪肉"
+        },
+        {
+          "kind": "veg",
+          "en": "Stir Fried Tofu",
+          "zh": "炒豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Shumai / (V) Okra Ohitashi",
+          "zh": "烧卖 /（素）日式凉拌秋葵"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Annin Tofu",
+          "zh": "杏仁豆腐"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "type": "menu",
+      "kcal": 837,
+      "protein": 46.3,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Tandoori Chicken",
+          "zh": "坦都里烤鸡"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetable Makhani w. Tofu",
+          "zh": "印式黄油蔬菜配豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Chickpea Curry",
+          "zh": "鹰嘴豆咖喱"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Pineapple w. Mikan",
+          "zh": "菠萝配蜜柑"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "type": "menu",
+      "kcal": 830,
+      "protein": 45.8,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Lemon Butter Whitefish",
+          "zh": "柠檬黄油白身鱼"
+        },
+        {
+          "kind": "veg",
+          "en": "Tofu Meuniere",
+          "zh": "黄油香煎豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Roasted Pumpkin w. Green Beans",
+          "zh": "烤南瓜配四季豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Mango Pudding",
+          "zh": "芒果布丁"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "type": "menu",
+      "kcal": 830,
+      "protein": 43.3,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Thai Basil Chicken",
+          "zh": "泰式打抛鸡"
+        },
+        {
+          "kind": "veg",
+          "en": "Thai Stir Fried Tofu",
+          "zh": "泰式炒豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Garlic Butter Spinach",
+          "zh": "蒜香黄油菠菜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Tapioca",
+          "zh": "水果西米露"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "type": "menu",
+      "kcal": 814,
+      "protein": 32.8,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SESAME",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Teriyaki Chicken",
+          "zh": "照烧鸡"
+        },
+        {
+          "kind": "veg",
+          "en": "Teriyaki Tofu w. Daikon",
+          "zh": "照烧豆腐配白萝卜"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Gyoza w. Dipping Sauce / (V) Edamame",
+          "zh": "煎饺配蘸酱 /（素）毛豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Orange Wedges",
+          "zh": "橙子块"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "type": "menu",
+      "kcal": 808,
+      "protein": 22.5,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Beef Stroganoff",
+          "zh": "俄式酸奶油炖牛肉"
+        },
+        {
+          "kind": "veg",
+          "en": "Soy Meat Stroganoff",
+          "zh": "大豆素肉酸奶油炖菜"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Sauteed Cauliflower w. Broccoli",
+          "zh": "炒花椰菜配西兰花"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Banana Cake",
+          "zh": "香蕉蛋糕"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "type": "menu",
+      "kcal": 794,
+      "protein": 37.3,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Butter Chicken Curry",
+          "zh": "黄油鸡咖喱"
+        },
+        {
+          "kind": "veg",
+          "en": "Keema Chickpea Curry",
+          "zh": "印式碎末鹰嘴豆咖喱"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Turmeric Cauliflower",
+          "zh": "姜黄花椰菜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Mixed Fruits",
+          "zh": "综合水果"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "type": "menu",
+      "kcal": 791,
+      "protein": 37.7,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Meat Lover's Pizza",
+          "zh": "多肉披萨"
+        },
+        {
+          "kind": "veg",
+          "en": "Margherita Pizza",
+          "zh": "玛格丽特披萨"
+        },
+        {
+          "kind": "carb",
+          "en": "Pesto Pasta",
+          "zh": "青酱意面"
+        },
+        {
+          "kind": "side",
+          "en": "Green Beans w. Garlic Oil",
+          "zh": "蒜油四季豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Jelly",
+          "zh": "水果啫喱"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "type": "menu",
+      "kcal": 809,
+      "protein": 45.9,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Chicken Fajitas",
+          "zh": "墨西哥鸡肉法士达"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetable Bean Tacos",
+          "zh": "蔬菜豆子塔可"
+        },
+        {
+          "kind": "carb",
+          "en": "Flour Tortilla w. Half Rice",
+          "zh": "墨西哥薄饼 + 半份白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Roasted Corn w. Tomato Salsa",
+          "zh": "烤玉米配番茄莎莎"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Apple Wedges",
+          "zh": "苹果块"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "type": "menu",
+      "kcal": 958,
+      "protein": 32.6,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Fish Fingers w. Tartar Sauce",
+          "zh": "炸鱼条配塔塔酱"
+        },
+        {
+          "kind": "veg",
+          "en": "Crispy Lemon Pepper Tofu",
+          "zh": "香脆柠檬胡椒豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Ratatouille",
+          "zh": "普罗旺斯炖菜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Carrot Cake",
+          "zh": "胡萝卜蛋糕"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "type": "menu",
+      "kcal": 873,
+      "protein": 36.9,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Barbeque Chicken",
+          "zh": "烧烤鸡"
+        },
+        {
+          "kind": "veg",
+          "en": "Grilled Vegetable & White Bean Casserole",
+          "zh": "烤蔬菜白芸豆焗菜"
+        },
+        {
+          "kind": "carb",
+          "en": "Mac N Cheese w. Half Rice",
+          "zh": "芝士通心粉 + 半份白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Buttered Corn w. Asparagus",
+          "zh": "黄油玉米配芦笋"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Sliced Pineapple",
+          "zh": "菠萝片"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "type": "menu",
+      "kcal": 795,
+      "protein": 30.3,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Juicy Beef Burgers",
+          "zh": "多汁牛肉汉堡"
+        },
+        {
+          "kind": "veg",
+          "en": "Grilled Vegetable Burgers",
+          "zh": "烤蔬菜汉堡"
+        },
+        {
+          "kind": "carb",
+          "en": "Crispy Potato Wedges",
+          "zh": "香脆薯角"
+        },
+        {
+          "kind": "side",
+          "en": "Steamed Green Beans",
+          "zh": "蒸四季豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Burger Salad - Onion, Tomato & Pickles",
+          "zh": "汉堡配菜（洋葱、番茄、酸黄瓜）"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Jelly",
+          "zh": "水果啫喱"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "type": "menu",
+      "event": "Happy Holidays Menu",
+      "eventZh": "节日特别菜单",
+      "kcal": 967,
+      "protein": 31.7,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Cezars Roasted Pork",
+          "zh": "招牌烤猪肉"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetarian Loaf w. Vegetable Demi",
+          "zh": "素食烤肉卷配蔬菜多蜜酱"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Rosemary Roasted Winter Vegetables",
+          "zh": "迷迭香烤冬季时蔬"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Crumble",
+          "zh": "水果酥粒派"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "closed",
+      "label": "Christmas Holiday",
+      "labelZh": "圣诞假期"
+    }
+  ]
+}
