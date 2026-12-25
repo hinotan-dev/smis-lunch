@@ -1,0 +1,866 @@
+{
+  "month": "2027-01",
+  "school": "St. Mary's International School",
+  "supplier": "Cezars Kitchen",
+  "source": "cezars.pdf (Jan 2027)",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "type": "closed",
+      "label": "Winter Holiday",
+      "labelZh": "寒假"
+    },
+    {
+      "date": "2027-01-04",
+      "type": "closed",
+      "label": "Winter Holiday",
+      "labelZh": "寒假"
+    },
+    {
+      "date": "2027-01-05",
+      "type": "closed",
+      "label": "Winter Holiday",
+      "labelZh": "寒假"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "menu",
+      "event": "Happy New Year Menu",
+      "eventZh": "新年特别菜单",
+      "kcal": 905,
+      "protein": 30.6,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Cezars Roast Pork w. Savory Demi",
+          "zh": "招牌烤猪肉配多蜜酱"
+        },
+        {
+          "kind": "veg",
+          "en": "Grilled Vegetable & White Bean Casserole",
+          "zh": "烤蔬菜白芸豆焗菜"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Oven Roasted Vegetables",
+          "zh": "烤时蔬"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Caramelized Pears",
+          "zh": "焦糖洋梨"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "type": "menu",
+      "kcal": 874,
+      "protein": 38.1,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Whitefish w. Tomato Cream",
+          "zh": "番茄奶油白身鱼"
+        },
+        {
+          "kind": "veg",
+          "en": "Mediterranean Chickpea Stew",
+          "zh": "地中海风鹰嘴豆炖菜"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Baked Broccoli w. Carrot",
+          "zh": "烤西兰花配胡萝卜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Crumble",
+          "zh": "水果酥粒派"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "type": "menu",
+      "kcal": 810,
+      "protein": 24.8,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Lemon & Olive Chicken Breast",
+          "zh": "柠檬橄榄鸡胸"
+        },
+        {
+          "kind": "veg",
+          "en": "Garbanzos w. Olive Tapenade",
+          "zh": "鹰嘴豆配橄榄酱"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Roasted Vegetables w. Mix Mushroom",
+          "zh": "烤时蔬配什锦蘑菇"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Chocolate Cake",
+          "zh": "巧克力蛋糕"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "type": "closed",
+      "label": "Professional Development Day / No School",
+      "labelZh": "教师发展日 / 停课"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "menu",
+      "kcal": 795,
+      "protein": 30.3,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Juicy Beef Burgers",
+          "zh": "多汁牛肉汉堡"
+        },
+        {
+          "kind": "veg",
+          "en": "Grilled Vegetable Burgers",
+          "zh": "烤蔬菜汉堡"
+        },
+        {
+          "kind": "carb",
+          "en": "Crispy Potato Wedges",
+          "zh": "香脆薯角"
+        },
+        {
+          "kind": "side",
+          "en": "Burger Salad - Onion, Tomato & Pickle",
+          "zh": "汉堡配菜（洋葱、番茄、酸黄瓜）"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Jelly",
+          "zh": "水果啫喱"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "type": "menu",
+      "kcal": 856,
+      "protein": 27.6,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Japanese Chicken Curry",
+          "zh": "日式鸡肉咖喱"
+        },
+        {
+          "kind": "veg",
+          "en": "Lentil Curry",
+          "zh": "小扁豆咖喱"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Croquettes w. Tsukemono",
+          "zh": "可乐饼配日式腌菜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Mixed Fruits",
+          "zh": "综合水果"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "type": "menu",
+      "kcal": 815,
+      "protein": 23.1,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Santa Fe Pork Tacos",
+          "zh": "圣塔菲猪肉塔可"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetable Bean Tacos",
+          "zh": "蔬菜豆子塔可"
+        },
+        {
+          "kind": "carb",
+          "en": "Flour Tortilla w. Half Rice",
+          "zh": "墨西哥薄饼 + 半份白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Corn Salsa",
+          "zh": "玉米莎莎"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Sliced Pineapple",
+          "zh": "菠萝片"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "type": "menu",
+      "kcal": 869,
+      "protein": 35.4,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Skillet Chicken & Vegetable Pasta",
+          "zh": "铁锅鸡肉蔬菜意面"
+        },
+        {
+          "kind": "veg",
+          "en": "Skillet Vegetarian Pasta",
+          "zh": "铁锅素食意面"
+        },
+        {
+          "kind": "carb",
+          "en": "Herb Rolls",
+          "zh": "香草面包卷"
+        },
+        {
+          "kind": "side",
+          "en": "Roasted Squash w. Green Beans",
+          "zh": "烤南瓜配四季豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Chocolate Cake",
+          "zh": "巧克力蛋糕"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "type": "menu",
+      "kcal": 966,
+      "protein": 42,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Penne Bolognese",
+          "zh": "博洛尼亚肉酱通心粉"
+        },
+        {
+          "kind": "veg",
+          "en": "Spaghetti w. Chickpeas in Pomodoro",
+          "zh": "番茄鹰嘴豆意面"
+        },
+        {
+          "kind": "carb",
+          "en": "Garlic Breadsticks",
+          "zh": "蒜香面包棒"
+        },
+        {
+          "kind": "side",
+          "en": "Sauteed Beans w. Carrot Flowers",
+          "zh": "炒四季豆配花形胡萝卜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Chocolate Bavarian",
+          "zh": "巧克力巴伐利亚奶冻"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "type": "menu",
+      "kcal": 872,
+      "protein": 37.7,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Butter Chicken Curry",
+          "zh": "黄油鸡咖喱"
+        },
+        {
+          "kind": "veg",
+          "en": "Kheema Chickpea Curry",
+          "zh": "印式碎末鹰嘴豆咖喱"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Turmeric Cauliflower w. Roasted Pumpkin",
+          "zh": "姜黄花椰菜配烤南瓜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Coconut Cake",
+          "zh": "椰子蛋糕"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "type": "menu",
+      "kcal": 849,
+      "protein": 30.6,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Fish Fingers w. Tartar Sauce",
+          "zh": "炸鱼条配塔塔酱"
+        },
+        {
+          "kind": "veg",
+          "en": "Crispy Lemon Pepper Tofu",
+          "zh": "香脆柠檬胡椒豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Ratatouille",
+          "zh": "普罗旺斯炖菜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Orange Wedges",
+          "zh": "橙子块"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "type": "menu",
+      "kcal": 907,
+      "protein": 34.2,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SESAME",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Buta Don",
+          "zh": "日式猪肉盖饭"
+        },
+        {
+          "kind": "veg",
+          "en": "Stir Fried Tofu",
+          "zh": "炒豆腐"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Gyoza / (V) Okra Ohitashi",
+          "zh": "煎饺 /（素）日式凉拌秋葵"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Annin Tofu",
+          "zh": "杏仁豆腐"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "type": "menu",
+      "kcal": 846,
+      "protein": 26.5,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "BBQ Chicken Pizza",
+          "zh": "烧烤鸡肉披萨"
+        },
+        {
+          "kind": "veg",
+          "en": "Margherita Pizza",
+          "zh": "玛格丽特披萨"
+        },
+        {
+          "kind": "carb",
+          "en": "Pesto Pasta",
+          "zh": "青酱意面"
+        },
+        {
+          "kind": "side",
+          "en": "Green Beans w. Garlic Oil",
+          "zh": "蒜油四季豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Apple Wedges",
+          "zh": "苹果块"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "type": "menu",
+      "kcal": 830,
+      "protein": 43.3,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SESAME",
+        "FISH",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Thai Basil Chicken",
+          "zh": "泰式打抛鸡"
+        },
+        {
+          "kind": "veg",
+          "en": "Thai Basil Tofu w. Vegetable",
+          "zh": "泰式打抛豆腐配蔬菜"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Garlic Butter Spinach",
+          "zh": "蒜香黄油菠菜"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Tapioca",
+          "zh": "水果西米露"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "type": "menu",
+      "kcal": 845,
+      "protein": 37.6,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Beef Lasagna",
+          "zh": "牛肉千层面"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetarian Lasagna",
+          "zh": "素千层面"
+        },
+        {
+          "kind": "carb",
+          "en": "Cezars Freshly Baked Focaccia",
+          "zh": "现烤佛卡夏"
+        },
+        {
+          "kind": "side",
+          "en": "Sauteed Cauliflower w. Broccoli",
+          "zh": "炒花椰菜配西兰花"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruits Jelly",
+          "zh": "水果啫喱"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "type": "menu",
+      "kcal": 793,
+      "protein": 39.8,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Herb Roasted Chicken",
+          "zh": "香草烤鸡"
+        },
+        {
+          "kind": "veg",
+          "en": "Grilled Vegetables w. Legumes",
+          "zh": "烤蔬菜配豆类"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Asparagus w. Lemon Pepper",
+          "zh": "柠檬胡椒芦笋"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Fruit Yogurt w. Oats",
+          "zh": "水果酸奶配燕麦"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "type": "menu",
+      "kcal": 927,
+      "protein": 28.3,
+      "allergens": [
+        "EGG",
+        "DAIRY",
+        "WHEAT",
+        "SESAME",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Shogayaki (Ginger Pork)",
+          "zh": "生姜烧猪肉"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetable Yakisoba w. Aburaage",
+          "zh": "蔬菜炒面配油炸豆皮"
+        },
+        {
+          "kind": "carb",
+          "en": "White Rice",
+          "zh": "白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Spring Roll w. Edamame",
+          "zh": "春卷配毛豆"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Banana Cake",
+          "zh": "香蕉蛋糕"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "type": "menu",
+      "kcal": 899,
+      "protein": 53.6,
+      "allergens": [
+        "DAIRY",
+        "WHEAT",
+        "SOY"
+      ],
+      "items": [
+        {
+          "kind": "main",
+          "en": "Chicken Fajitas",
+          "zh": "墨西哥鸡肉法士达"
+        },
+        {
+          "kind": "veg",
+          "en": "Vegetable Bean Tacos",
+          "zh": "蔬菜豆子塔可"
+        },
+        {
+          "kind": "carb",
+          "en": "Flour Tortilla w. Half Rice",
+          "zh": "墨西哥薄饼 + 半份白饭"
+        },
+        {
+          "kind": "side",
+          "en": "Roasted Corn w. Tomato Salsa",
+          "zh": "烤玉米配番茄莎莎"
+        },
+        {
+          "kind": "salad",
+          "en": "Mixed Green Salad",
+          "zh": "综合生菜沙拉"
+        },
+        {
+          "kind": "drink",
+          "en": "Drink",
+          "zh": "饮料"
+        },
+        {
+          "kind": "dessert",
+          "en": "Pineapple",
+          "zh": "菠萝"
+        }
+      ]
+    }
+  ]
+}
