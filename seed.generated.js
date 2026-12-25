@@ -4,6 +4,7 @@ import m2026_09 from "./data/lunch-2026-09.json";
 import m2026_10 from "./data/lunch-2026-10.json";
 import m2026_11 from "./data/lunch-2026-11.json";
 import m2026_12 from "./data/lunch-2026-12.json";
+import m2027_01 from "./data/lunch-2027-01.json";
 
-export const SEED = [m2026_08, m2026_09, m2026_10, m2026_11, m2026_12];
-export const SEED_VERSION = 5;
+export const SEED = [m2026_08, m2026_09, m2026_10, m2026_11, m2026_12, m2027_01];
+export const SEED_VERSION = 6;
